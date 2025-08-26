@@ -1,2 +1,8 @@
+<<<<<<< Updated upstream
 hello world
 java
+nw file 
+=======
+new line added
+new line added hehbhegbfudgiuafyhaygbfieagdvci 
+>>>>>>> Stashed changes
